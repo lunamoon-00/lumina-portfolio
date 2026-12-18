@@ -27,8 +27,7 @@ export function Cover() {
 
       <div className="stampwrap">
         <div className="cover">
-          {/* ENGINEERING 号の写真は仮（Midjourneyの素材が来たら差し替え） */}
-          <div className="photo" data-m="eng"><div className="eng-photo"><div className="orb" /></div></div>
+          <div className="photo eng" data-m="eng"><img src="/img/eng-cover.jpg" alt="水色のレースのドレスで、ノートPCに向かう女の子" /></div>
           <div className="photo" data-m="cre"><img src={COVER_IMG} alt="AIアイドル I♥DOLL" /></div>
           <div className="glitter" aria-hidden="true" />
           <h1 className="title">Lumina</h1>
@@ -120,7 +119,7 @@ export function Feature() {
         <div>
           <div className="feature" data-m="eng">
             <div>
-              <div className="stampbox"><div className="ph clip"><div className="art feature-art"><b>1h → 3min</b></div></div></div>
+              <div className="stampbox"><div className="ph clip"><img src="/img/eng-feature.jpg" alt="レースの手袋でスマホのチェックリストを持つ手" /></div></div>
               <p className="cap-line"><span>WELFARE SYSTEM</span><span>PHOTO COMING SOON</span></p>
             </div>
             <div>

@@ -62,7 +62,7 @@ const CONFIDENTIAL = '※ 守秘義務のため、実際の画面は載せてい
 export const works: Work[] = [
   {
     mode: 'eng', meta: 'ENGINEERING / WELFARE', title: '福祉施設の業務システム ×7',
-    card: ['1h → 3min', '作業報告にかかる時間'], art: '1h → 3min',
+    card: ['1h → 3min', '作業報告にかかる時間'], img: '/img/work-welfare.jpg',
     lead: '就労継続支援B型の事業所で、作業報告・支援記録の通知・月末報告書など、7つの仕組みをヒアリングから導入まで担当しました。',
     stat: ['1h → 3min', '作業報告にかかる時間'],
     blocks: [
@@ -88,7 +88,7 @@ export const works: Work[] = [
   },
   {
     mode: 'eng', meta: 'ENGINEERING / FULL STACK', title: 'SkillScope',
-    card: ['4 CLOUDS', 'Vercel・Supabase・Google Cloud・AWS'], art: 'SkillScope',
+    card: ['4 CLOUDS', 'Vercel・Supabase・Google Cloud・AWS'], img: '/img/work-skillscope.jpg',
     lead: '求人の分析・学習ログ・面接コーチを1つにした、転職活動のためのアプリ。4つのクラウドを組み合わせて、ひとりで作りました。',
     stat: ['33', '求人5件から抽出したスキルの種類'],
     blocks: [
@@ -119,7 +119,7 @@ export const works: Work[] = [
   },
   {
     mode: 'eng', meta: 'ENGINEERING / AWS', title: '申告ノート',
-    card: ['1 PHOTO', 'LINEにレシートを送るだけ'], art: '1 photo',
+    card: ['1 PHOTO', 'LINEにレシートを送るだけ'], img: '/img/work-shinkoku.jpg',
     lead: 'LINEにレシートの写真を送るだけで、帳簿づけから確定申告の値まで。夫婦2人で使うために、AWS中心で作りました。',
     stat: ['249', 'API の自動テスト（税の計算・他人のデータが見えないことも確認）'],
     blocks: [
@@ -148,7 +148,7 @@ export const works: Work[] = [
   },
   {
     mode: 'eng', meta: 'ENGINEERING / AUTOMATION', title: '動画制作の自動化',
-    card: ['−80%', '1本あたりの制作時間'], art: '−80%',
+    card: ['−80%', '1本あたりの制作時間'], img: '/img/work-video.jpg',
     lead: 'AI系企業のコンテンツ制作で、動画の編集作業を Claude Code・Codex に任せる仕組みを作りました。',
     stat: ['−80%', '動画1本あたりの制作時間（約5時間 → 30分〜1時間）'],
     blocks: [
@@ -201,7 +201,7 @@ export const works: Work[] = [
   },
   {
     meta: 'ENGINEERING × CREATIVE', title: 'I♥DOLL AI LIVE SYSTEM',
-    card: ['5 AI', 'キャラクターが自動で会話・配信'], art: '5 AI',
+    card: ['5 AI', 'キャラクターが自動で会話・配信'], img: '/img/work-live.jpg',
     lead: 'オリジナルAIアイドル「I♥DOLL」の5人を、ライブ配信でも動かすための仕組み。Geminiで会話を作り、OBSで配信画面に流します。',
     stat: ['5 AI', 'キャラクターが自動で会話・配信'],
     blocks: [['BUILD', 'つくったもの', ['Geminiで、キャラクターごとの会話を生成', 'OBSで、会話を配信画面に流す']]],
