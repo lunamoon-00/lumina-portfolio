@@ -434,3 +434,7 @@ footer .foot{font-size:12.5px}
 }
 /* スマホ：作品の題名が細く折り返さないよう、「READ →」は隠す（カード全体が押せる） */
 @media(max-width:600px){.look .go{display:none}.look .meta{grid-template-columns:auto 1fr}}
+/* 表紙のロゴ：写真の顔にかからないよう、小さく・上に */
+.cover .title{top:14px;font-size:clamp(56px,6.6vw,92px)}
+.cover .invite{top:clamp(96px,10vw,128px)}
+.cover .tate{top:clamp(104px,11vw,140px)}
