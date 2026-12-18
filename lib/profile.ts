@@ -7,7 +7,7 @@
 export const facts = [
   { value: '7', label: '福祉施設に導入した\n業務システム' },
   { value: '20+', label: 'AIスクールで\n制作した教材' },
-  { value: '4', label: '業務委託で\n取引している企業・団体' },
+  { value: '9', label: '業務委託で\n取引している企業・団体' },
   { value: '3年', label: '福祉の現場で\n働いた経験' },
 ];
 
@@ -16,7 +16,7 @@ export type CareerItem = { when: string; title: string; text?: string; points?: 
 export const career: CareerItem[] = [
   {
     when: '2026.01 — NOW', now: true,
-    title: 'フリーランス（業務委託で4社と取引）',
+    title: 'フリーランス（業務委託で9社と取引）',
     points: [
       '福祉施設（就労継続支援B型）：業務システムの開発・導入（7件）',
       'AIスクール：受講生のチャット・テクニカルサポート、教材制作（20本以上）、問い合わせ対応の仕組みづくり、イベント出演',

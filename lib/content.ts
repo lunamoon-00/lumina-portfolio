@@ -27,7 +27,7 @@ export const numbers: BigNumber[] = [
   { mode: 'eng', value: 7, unit: 'SYSTEMS', text: '福祉施設に導入した業務システム' },
   { mode: 'eng', value: 80, prefix: '−', suffix: '%', unit: 'TIME CUT', text: '動画1本あたりの制作時間' },
   { mode: 'eng', value: 20, suffix: '+', unit: 'COURSES', text: 'AIスクールで制作した教材' },
-  { mode: 'eng', value: 4, unit: 'CLIENTS', text: '業務委託で取引している企業・団体' },
+  { mode: 'eng', value: 9, unit: 'CLIENTS', text: '業務委託で取引している企業・団体' },
   { mode: 'cre', value: 124000, unit: 'VIEWS', text: '2つのチャンネルの直近1年の視聴回数' },
   { mode: 'cre', value: 165, unit: 'SUBSCRIBERS', text: 'I♥DOLLのチャンネル登録者' },
   { mode: 'cre', value: 318, unit: 'HOURS', text: '直近1年に見られた時間' },

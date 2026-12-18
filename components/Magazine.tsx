@@ -70,7 +70,7 @@ export function EditorsNote() {
           <div className="note">
             <p className="mhead" data-m="eng">現場を知っているから、<br />使われる仕組みをつくれる。</p>
             <p className="mhead" data-m="cre">好きな世界観を、<br />AIで、ひとつの作品に。</p>
-            <p className="body">福祉・医療の現場で対人支援を経験したあと、2025年10月に生成AIを学び始めました。いまは業務委託で4社と取引し、AIを使った業務システムの開発と、AI映像の制作をしています。</p>
+            <p className="body">福祉・医療の現場で対人支援を経験したあと、2025年10月に生成AIを学び始めました。いまは業務委託で9社と取引し、AIを使った業務システムの開発と、AI映像の制作をしています。</p>
           </div>
         </div>
       </div>
@@ -213,7 +213,7 @@ export function Profile() {
             <p className="nm">Lumina</p>
             <p className="rl">AI ENGINEER × AI CREATOR</p>
             <dl>
-              <div><dt>WORK</dt><dd>フリーランス（業務委託で4社と取引）</dd></div>
+              <div><dt>WORK</dt><dd>フリーランス（業務委託で9社と取引）</dd></div>
               <div><dt>SINCE</dt><dd>2025年10月にAIを学び始める</dd></div>
               <div><dt>CAREER</dt><dd>福祉事業所の立ち上げ・リーダー（約3年）、医療事務、ライター</dd></div>
               <div><dt>SKILLS</dt><dd>Python・TypeScript・AWS・Google Cloud・Supabase・LLM API・n8n・Claude Code</dd></div>
