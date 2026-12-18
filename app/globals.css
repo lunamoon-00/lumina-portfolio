@@ -8,11 +8,11 @@
    見出しの日本語は明朝、英字は細いキャピタル、アクセントに筆記体を1語だけ
    ================================================================ */
 :root{
-  --ink:#5e4c56; --deep:#3f2f38; --muted:#9a8791; --rule:rgba(63,47,56,.22); --white:#fffafc;
+  --ink:#4a3943; --deep:#36262f; --muted:#6e5a64; --rule:rgba(63,47,56,.28); --white:#fffafc;
   --cap:var(--font-italiana),serif; --script:var(--font-pinyon),cursive; --black:var(--font-jacquard),serif; --poem:var(--font-cormorant),serif; --thin:var(--font-antonio),sans-serif; --mincho:var(--font-mincho),serif; --goth:var(--font-gothic),sans-serif;
   --ease:cubic-bezier(.22,1,.36,1); --pad:clamp(20px,5.5vw,88px);
 }
-html[data-mode="engineering"]{ --bg:#e8ebf4; --bg2:#f2f4fa; --a:#6676b8; --a2:#aebde4; --a3:#d5ddf2; --bf:#cfc6f2; --hero:#4f5fa8; }
+html[data-mode="engineering"]{ --bg:#e8ebf4; --bg2:#f2f4fa; --a:#4a5aa0; --a2:#aebde4; --a3:#d5ddf2; --bf:#cfc6f2; --hero:#4f5fa8; }
 html[data-mode="creative"]{    --bg:#f5e0e8; --bg2:#faeef3; --a:#a8354f; --a2:#e4a5b8; --a3:#f1cdd9; --bf:#c4ead5; --hero:#a3182f; }
 /* 写真の上の白い文字：ふわっと光らせる */
 :root{ --glow:0 0 1px #fff,0 0 10px var(--a2),0 0 26px rgba(255,255,255,.75); }
@@ -25,7 +25,7 @@ img{display:block;max-width:100%}
 ::selection{background:var(--a2);color:#fff}
 main{position:relative;z-index:2;overflow-x:clip}
 /* うっすら紙の質感 */
-.paper{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+.paper{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.25;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .35 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* ================================================================
@@ -362,3 +362,75 @@ footer .word{font-family:var(--black);letter-spacing:.02em}
 .steps .ex{margin-top:14px;padding:14px 18px;background:var(--bg2);font-size:13px;transition:background .9s}
 .steps .ex small{display:block;font-family:var(--cap);letter-spacing:.24em;color:var(--a);font-size:11px}
 @media(max-width:860px){.timeline>li,.skills div,.steps>li{grid-template-columns:1fr;gap:6px}.cards{grid-template-columns:1fr}.sub-head{padding-top:110px}}
+
+/* ================================================================
+   視認性の調整（2026-12-18）
+   ・小さな英字のラベルは、細いキャピタル（Italiana）だと消えそうなので、ゴシックの太めに
+   ・文字の最小は12.5px、本文は15.5px
+   ・うすい文字は、背景との差（コントラスト）4.5以上になる濃さに
+   ================================================================ */
+body{font-size:15px}
+.tag,.toc small,.cap-line,.feature .kicker,.num span,.look .k,.look .go,.prof .rl,.prof dt,.qa .q span,.links small,.mail,
+.folio,.stage .side li span,.scroll,#case .k,#case h4,.timeline time,.skills dt,.steps .sno span,.steps .ex small,
+.menu,.issue-switch,footer .foot,.toc .p,.side h2 small{font-family:var(--goth);font-weight:500;letter-spacing:.14em}
+/* 上のメニュー */
+.menu{font-size:13px;gap:26px}
+.issue-switch{font-size:13px}
+.issue-switch button{color:var(--muted)}
+header.top.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--rule)}
+header.top:not(.solid) .issue-switch button{color:rgba(255,255,255,.78)}
+/* 表紙まわり */
+.stage .folio,.stage .scroll,.stage .side h2 small,.stage .side li span{color:rgba(255,255,255,.9)}
+.stage .poem{color:#fff}
+.stage .side li{font-size:14px}
+.side h2 small{font-size:12.5px}
+.folio{font-size:13px}
+.cover .blurb{font-size:13px;text-shadow:0 1px 3px rgba(40,25,35,.9),0 0 14px rgba(40,25,35,.6)}
+.cover .invite{text-shadow:0 1px 3px rgba(40,25,35,.7),0 0 12px rgba(40,25,35,.4)}
+/* 誌面の文字 */
+.tag{font-size:13px}
+.tag small{font-size:12.5px;letter-spacing:.12em;margin-top:2px}
+.body{font-size:15.5px;max-width:600px}
+.poem{font-size:18px}
+.dec .poem{color:var(--a)}
+.toc .p{font-size:13px;color:var(--a)}
+.toc small{font-size:12.5px}
+.toc b{font-size:19px}
+.cap-line{font-size:12.5px}
+.feature .kicker{font-size:13px}
+.chips{font-size:13.5px;color:var(--ink)}
+.num span{font-size:13px}
+.num p{font-size:13.5px;color:var(--ink)}
+.look .k{font-size:12.5px}
+.look .st{font-size:14px}
+.look .go{font-size:13px}
+.look .n,.tag em,.cards .cno,.steps .sno b,.subpage .num b{font-family:var(--cap)}
+.prof dl div{font-size:14.5px}
+.prof dt{font-size:12.5px}
+.qa .q{font-size:19px}
+.qa .a{font-size:15px}
+.links small{font-size:12.5px}
+.mail{font-size:14px;color:var(--ink)}
+footer .foot{font-size:12.5px}
+/* 作品の詳しい説明 */
+#case .k{font-size:12.5px}
+#case h4{font-size:13px}
+#case li,#case .blk p{font-size:15px}
+#case .tags{font-size:13.5px;color:var(--ink)}
+#case .fine{font-size:13px}
+/* サブページ */
+.story,.timeline p,.timeline ul,.skills div,.cards p,.steps p{font-size:15px}
+.timeline time,.skills dt,.steps .sno span{font-size:12.5px}
+.steps .ex{font-size:14px}
+.steps .ex small{font-size:12px}
+.cards .items{font-size:13.5px;color:var(--ink)}
+/* スマホ：メニューを2段目に出す（いままで隠れていた） */
+@media(max-width:860px){
+  header.top{grid-template-columns:auto 1fr;row-gap:8px;padding-top:12px;padding-bottom:10px}
+  .menu{display:flex;grid-column:1/-1;justify-self:stretch;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:.08em}
+  .issue-switch{font-size:12px;letter-spacing:.08em}
+  .stage{padding-top:120px}
+  .sub-head{padding-top:130px}
+}
+/* スマホ：作品の題名が細く折り返さないよう、「READ →」は隠す（カード全体が押せる） */
+@media(max-width:600px){.look .go{display:none}.look .meta{grid-template-columns:auto 1fr}}
