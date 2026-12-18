@@ -1,7 +1,7 @@
-# MICHIRU Portfolio
+# Lumina Portfolio
 
 AIエンジニアリング × AIクリエイティブのポートフォリオサイト。
-ENGINEERING / CREATIVE の2つのモードを切り替えて、開発の実績と映像の実績を見せる。
+ファッション誌の誌面のような作りで、ENGINEERING 号 / CREATIVE 号を切り替えて、開発の実績と映像の実績を見せる。
 
 ## 使っている技術
 
@@ -10,7 +10,7 @@ ENGINEERING / CREATIVE の2つのモードを切り替えて、開発の実績�
 | Next.js（App Router） | ページをあらかじめ作っておき、速く表示する |
 | TypeScript | 載せる中身（数字・作品）に型を付け、書き間違いを防ぐ |
 | Tailwind CSS | スタイルの土台 |
-| three.js | 3Dの粒（形が変わる演出）、光のにじみ・色ずれのポストエフェクト |
+| SVG | リボン・ちょうちょ・飾り線を、画像ではなく線で描く |
 | next/font | フォントをサイト内から配信する |
 | Vercel | 公開 |
 
@@ -20,9 +20,10 @@ ENGINEERING / CREATIVE の2つのモードを切り替えて、開発の実績�
 |---|---|
 | `lib/content.ts` | トップページの数字・作品・説明文（文章を直すときはここ） |
 | `lib/profile.ts` | ABOUT・HOW I BUILD ページの中身 |
-| `lib/visuals.ts` | 作品カードのイメージ図（SVG） |
-| `components/` | 画面の部品（セクション・メニュー・HUDなど） |
-| `lib/experience/` | 動き（3Dの粒・スクロール演出・カーソル・音・オープニング）。役目ごとにファイルを分けている（入り口は `index.ts`） |
+| `components/Magazine.tsx` | トップページの誌面（表紙・特集・作品など） |
+| `components/SubPage.tsx` | サブページの外枠 |
+| `components/Ornaments.tsx` | 飾りの部品（リボン・ちょうちょ・飾り線） |
+| `components/Effects.tsx` | 動き（号の切り替え・スクロール演出・作品の説明・カーソル） |
 | `app/globals.css` | 見た目 |
 
 ## 手元で動かす
@@ -32,9 +33,8 @@ npm install
 npm run dev
 ```
 
-ブラウザで http://localhost:3000 を開く。URLの最後に `?intro` を付けると、オープニングをもう一度見られる。
+ブラウザで http://localhost:3000 を開く。
 
 ## これからやること
 
-- 作品の詳しいページ（`/works/[slug]`）
-- SkillScope の完成後に掲載
+- Midjourney の写真に差し替え（ENGINEERING 号の表紙・特集、開発の作品の仮の絵）

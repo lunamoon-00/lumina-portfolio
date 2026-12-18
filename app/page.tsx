@@ -1,28 +1,27 @@
-// トップページ。部品を上から順に並べているだけ
-import { Backdrop, Hud, Cursor, CaseDialog, Transition, Intro } from '@/components/Overlays';
+// トップページ。誌面の部品を上から順に並べているだけ
 import { Nav } from '@/components/Nav';
-import { Hero, Impact, Numbers, Works, Contact } from '@/components/Sections';
-import { Experience } from '@/components/Experience';
+import { OrnamentDefs } from '@/components/Ornaments';
+import { Cover, EditorsNote, Contents, Feature, Numbers, Works, Profile, Contact, Footer, Overlays } from '@/components/Magazine';
+import { Effects } from '@/components/Effects';
 
 export default function Home() {
   return (
     <>
-      <Backdrop />
-      <Hud />
-      <Cursor />
-      <CaseDialog />
-      <Transition />
-      <Intro />
-      <Nav />
-      <main>
-        <Hero />
-        <Impact />
+      <OrnamentDefs />
+      <Overlays />
+      <Nav onHero />
+      <main id="top">
+        <Cover />
+        <EditorsNote />
+        <Contents />
+        <Feature />
         <Numbers />
         <Works />
+        <Profile />
         <Contact />
       </main>
-      <footer>© 2026 MICHIRU — BUILT WITH CLAUDE CODE</footer>
-      <Experience />
+      <Footer />
+      <Effects />
     </>
   );
 }

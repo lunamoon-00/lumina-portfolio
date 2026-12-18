@@ -1,48 +1,52 @@
 // ABOUT・HOW I BUILD などのサブページの外枠。
-// 背景（マス目・星雲・走査線）と四隅の枠だけを出し、3Dの粒は出さない（読みやすさを優先）
+// トップページと同じ誌面の作り（左に小さな見出し、右に本文）で、表紙の代わりに扉ページを置く
 import type { ReactNode } from 'react';
-import { CONTACT_EMAIL } from '@/lib/content';
 import { Nav } from './Nav';
-import { ModeSync } from './ModeSync';
+import { OrnamentDefs, Dec, Tag } from './Ornaments';
+import { Contact, Footer, Overlays } from './Magazine';
+import { Effects } from './Effects';
 
 export function SubPage({ current, children }: { current: '/how-i-build' | '/about'; children: ReactNode }) {
   return (
     <>
-      <div className="gridlines" />
-      <div className="nebula" />
-      <div className="scanlines" />
-      <div className="hud" aria-hidden="true">
-        <i className="c tl" /><i className="c tr" /><i className="c bl" /><i className="c br" />
-      </div>
+      <OrnamentDefs />
+      <Overlays />
       <Nav current={current} />
-      <main className="page">{children}</main>
-      <footer>© 2026 MICHIRU — BUILT WITH CLAUDE CODE</footer>
-      <ModeSync />
+      <main className="subpage">
+        {children}
+        <Contact no="—" />
+      </main>
+      <Footer />
+      <Effects />
     </>
   );
 }
 
-/** ページの見出し部分 */
-export function PageHead({ eyebrow, title, lead }: { eyebrow: string; title: ReactNode; lead: ReactNode }) {
+/** 扉ページ（大きな英字の見出し・一言・日本語の見出し・リード文） */
+export function PageHead({ folio, title, poem, head, lead }: { folio: string; title: ReactNode; poem: string; head: ReactNode; lead: ReactNode }) {
   return (
-    <header className="page-head">
-      <p className="eyebrow">{eyebrow}</p>
-      <h1>{title}</h1>
-      <p className="lead">{lead}</p>
+    <header className="sec sub-head">
+      <p className="folio">{folio}</p>
+      <h1 className="disp">{title}</h1>
+      <Dec poem={poem} />
+      <div className="note">
+        <p className="mhead">{head}</p>
+        <p className="body">{lead}</p>
+      </div>
     </header>
   );
 }
 
-/** ページの最後のお問い合わせ */
-export function PageCta() {
-  const mailto = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+/** サブページの1つの段（左に小さな見出し、右に中身） */
+export function Block({ en, ja, no, title, children }: { en: string; ja: string; no: string; title?: ReactNode; children: ReactNode }) {
   return (
-    <section className="page-cta">
-      <p className="eyebrow">CONTACT</p>
-      <h2>LET&apos;S<br /><em>BUILD.</em></h2>
-      <div className="ctas">
-        <a href={mailto('【採用・業務委託】ポートフォリオを拝見しました')} className="btn primary"><small>FOR RECRUITERS</small>採用・業務委託のご連絡</a>
-        <a href={mailto('【ご相談】MV・映像・仕組み化について')} className="btn"><small>FOR CLIENTS</small>MV・映像・仕組み化のご相談</a>
+    <section className="sec">
+      <div className="row rise">
+        <Tag en={en} ja={ja} no={no} />
+        <div>
+          {title && <h2 className="mhead sub-title">{title}</h2>}
+          {children}
+        </div>
       </div>
     </section>
   );
