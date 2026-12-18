@@ -440,3 +440,8 @@ footer .foot{font-size:12.5px}
 .cover .tate{top:clamp(104px,11vw,140px)}
 /* ENGINEERING 号の表紙写真（Google Flowで作成）：YouTube用の拡大はしない */
 .cover>.photo.eng img{transform:none;object-position:50% 40%}
+/* お問い合わせ：コピー・メールアプリのリンク */
+.mail-alt{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.mail-alt button,.mail-alt a{font-family:var(--goth);font-weight:500;font-size:13px;letter-spacing:.08em;color:var(--deep);background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:7px 16px;cursor:pointer;text-decoration:none}
+.mail-alt button:hover,.mail-alt a:hover{border-color:var(--a);color:var(--a)}
+.mail-note{margin-top:10px;font-size:13px;color:var(--muted);line-height:1.8}

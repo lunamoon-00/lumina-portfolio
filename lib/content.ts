@@ -7,6 +7,8 @@ export const CONTACT_EMAIL = 'lumina.official.me@gmail.com';
 
 /** お問い合わせのメールを開くリンク（件名つき） */
 export const mailto = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+// メールアプリが設定されていないパソコンでも開けるよう、Gmailの作成画面へのリンクも用意する
+export const gmail = (subject: string) => `https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT_EMAIL}&su=${encodeURIComponent(subject)}`;
 
 /** どちらのモードで見せるか。eng = ENGINEERING、cre = CREATIVE、両方なら undefined */
 export type Mode = 'eng' | 'cre';

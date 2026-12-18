@@ -1,7 +1,8 @@
 // トップページの誌面。表紙 → 巻頭のことば → もくじ → 特集 → 数字 → 作品 → プロフィール → お問い合わせ
 // 号（モード）ごとに出し分ける部分は data-m="eng" / "cre" を付ける（CSS がもう片方を隠す）
 /* eslint-disable @next/next/no-img-element -- 外部の画像（YouTube）をそのまま出すため */
-import { numbers, works, mailto } from '@/lib/content';
+import { numbers, works, mailto, gmail, CONTACT_EMAIL } from '@/lib/content';
+import { CopyMail } from './CopyMail';
 import { Dec, Tag } from './Ornaments';
 
 const COVER_IMG = 'https://i.ytimg.com/vi/QbhDjxC6-uI/maxresdefault.jpg';
@@ -248,10 +249,15 @@ export function Contact({ no = '08' }: { no?: string }) {
             <p className="mhead">いっしょに、<br />すてきな仕組みを。</p>
             <div>
               <div className="links">
-                <a href={mailto('【採用・業務委託】ポートフォリオを拝見しました')}><span><small>FOR RECRUITERS</small><b>採用・業務委託のご連絡</b></span><i>→</i></a>
-                <a href={mailto('【ご相談】MV・映像・仕組み化について')}><span><small>FOR CLIENTS</small><b>MV・映像・仕組み化のご相談</b></span><i>→</i></a>
+                <a href={gmail('【採用・業務委託】ポートフォリオを拝見しました')} target="_blank" rel="noopener noreferrer"><span><small>FOR RECRUITERS</small><b>採用・業務委託のご連絡</b></span><i>→</i></a>
+                <a href={gmail('【ご相談】MV・映像・仕組み化について')} target="_blank" rel="noopener noreferrer"><span><small>FOR CLIENTS</small><b>MV・映像・仕組み化のご相談</b></span><i>→</i></a>
               </div>
-              <p className="mail">lumina.official.me@gmail.com</p>
+              <p className="mail">{CONTACT_EMAIL}</p>
+              <p className="mail-alt">
+                <CopyMail email={CONTACT_EMAIL} />
+                <a href={mailto('ポートフォリオを拝見しました')}>メールアプリで開く</a>
+              </p>
+              <p className="mail-note">ボタンを押すと、Gmailの作成画面が開きます。ほかのメールを使うときは、アドレスをコピーしてください。</p>
             </div>
           </div>
         </div>
