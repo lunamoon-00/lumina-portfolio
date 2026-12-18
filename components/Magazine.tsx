@@ -43,7 +43,7 @@ export function Cover() {
             <p className="phrase" data-m="cre">Poupée Japonaise</p>
             <svg className="orn" viewBox="0 0 360 40" aria-hidden="true"><use href="#orn" /></svg>
             <p className="blurb" data-m="eng">福祉施設に、7件の業務システムを導入。<br />現場の1時間を、3分にしました。</p>
-            <p className="blurb" data-m="cre">AIアイドル「I♥DOLL」を、ひとりで立ち上げ。<br />直近1年で、10.5万回見られています。</p>
+            <p className="blurb" data-m="cre">AIアイドル「I♥DOLL」を、ひとりで立ち上げ。<br />直近1年で、11.4万回見られています。</p>
           </div>
         </div>
       </div>
@@ -80,7 +80,7 @@ export function EditorsNote() {
 
 /* ============ もくじ ============ */
 const TOC = [
-  { href: '/#feature', p: 'P.04', en: 'FEATURE', eng: '現場の1時間を、3分に', cre: 'ゼロから、10.5万回' },
+  { href: '/#feature', p: 'P.04', en: 'FEATURE', eng: '現場の1時間を、3分に', cre: 'ゼロから、11.4万回' },
   { href: '/#numbers', p: 'P.05', en: 'NUMBERS', ja: '数字で見る、わたし' },
   { href: '/#works', p: 'P.06', en: 'WORKS', ja: '作品集' },
   { href: '/#profile', p: 'P.07', en: 'PROFILE', ja: 'プロフィール' },
@@ -137,8 +137,8 @@ export function Feature() {
             </div>
             <div>
               <p className="kicker">CREATIVE / ORIGINAL IP</p>
-              <p className="mhead">ゼロから、<br />10.5万回。</p>
-              <p className="body">AIアイドル「I♥DOLL」を、企画・世界観・5人のキャラクター・作詞・AI音楽・MV・短編ドラマ・YouTube運用まで、ひとりで立ち上げました。直近1年で10.5万回の視聴、165人のチャンネル登録につながっています。</p>
+              <p className="mhead">ゼロから、<br />11.4万回。</p>
+              <p className="body">AIアイドル「I♥DOLL」を、企画・世界観・5人のキャラクター・作詞・AI音楽・MV・短編ドラマ・YouTube運用まで、ひとりで立ち上げました。直近1年で11.4万回の視聴、177人のチャンネル登録につながっています。</p>
               <div className="chips"><span>企画・世界観</span><span>キャラクター設計</span><span>作詞・AI音楽</span><span>MV・短編ドラマ</span><span>分析・改善</span></div>
             </div>
           </div>

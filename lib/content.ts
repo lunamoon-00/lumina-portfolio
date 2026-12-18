@@ -28,9 +28,9 @@ export const numbers: BigNumber[] = [
   { mode: 'eng', value: 80, prefix: '−', suffix: '%', unit: 'TIME CUT', text: '動画1本あたりの制作時間' },
   { mode: 'eng', value: 20, suffix: '+', unit: 'COURSES', text: 'AIスクールで制作した教材' },
   { mode: 'eng', value: 9, unit: 'CLIENTS', text: '業務委託で取引している企業・団体' },
-  { mode: 'cre', value: 124000, unit: 'VIEWS', text: '2つのチャンネルの直近1年の視聴回数' },
-  { mode: 'cre', value: 165, unit: 'SUBSCRIBERS', text: 'I♥DOLLのチャンネル登録者' },
-  { mode: 'cre', value: 318, unit: 'HOURS', text: '直近1年に見られた時間' },
+  { mode: 'cre', value: 133000, unit: 'VIEWS', text: '2つのチャンネルの直近1年の視聴回数' },
+  { mode: 'cre', value: 177, unit: 'SUBSCRIBERS', text: 'I♥DOLLのチャンネル登録者' },
+  { mode: 'cre', value: 318, unit: 'HOURS', text: 'I♥DOLLが直近1年に見られた時間' },
   { mode: 'cre', value: 122, unit: 'VIDEOS', text: 'I♥DOLLで公開した動画' },
 ];
 
@@ -165,14 +165,14 @@ export const works: Work[] = [
   },
   {
     mode: 'cre', meta: 'CREATIVE / ORIGINAL IP', title: 'I♥DOLL オリジナルAIアイドル',
-    card: ['10.5万回', '直近1年の視聴回数'], img: yt('QbhDjxC6-uI'),
+    card: ['11.4万回', '直近1年の視聴回数'], img: yt('QbhDjxC6-uI'),
     lead: '企画・世界観・5人のキャラクター・作詞・AI音楽・MV・短編ドラマ・YouTube運用まで、ひとりで立ち上げました。',
-    stat: ['10.5万回', '直近1年の視聴回数（2026年11月時点）'],
+    stat: ['11.4万回', '直近1年の視聴回数（2026年12月時点）'],
     blocks: [
       ['ROLE', '担当', ['企画・世界観・5人のキャラクター設計', '作詞・AI音楽', 'MV・短編ドラマ', 'YouTubeの運用・分析・改善']],
       ['RESULT', '成果', [
-        '直近1年で<strong>10.5万回</strong>の視聴、<strong>259時間</strong>の再生',
-        'チャンネル登録者<strong>165人</strong>、公開した動画<strong>122本</strong>',
+        '直近1年で<strong>11.4万回</strong>の視聴、<strong>317.6時間</strong>の再生',
+        'チャンネル登録者<strong>177人</strong>、公開した動画<strong>122本</strong>',
       ]],
     ],
     tags: ['企画', 'キャラクター設計', '作詞', 'AI音楽', 'MV', 'YouTube運用'],
